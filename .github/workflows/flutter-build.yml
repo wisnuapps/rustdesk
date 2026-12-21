@@ -234,6 +234,7 @@ jobs:
           p = "libs/hbb_common/src/config.rs"
           s = open(p, "r", encoding="utf-8").read()
           repls = [
+              ('pub static ref APP_NAME: RwLock<String> = RwLock::new("RustDesk".to_owned());', 'pub static ref APP_NAME: RwLock<String> = RwLock::new("abcom_remo".to_owned());'),
               ('pub const RENDEZVOUS_SERVERS: &[&str] = &["rs-ny.rustdesk.com"];', 'pub const RENDEZVOUS_SERVERS: &[&str] = &["139.255.116.18"];'),
               ('pub const RS_PUB_KEY: &str = "OeVuKk5nlHiXp+APNn0Y3pC1Iwpwn44JGqrQCsWqmBw=";', 'pub const RS_PUB_KEY: &str = "MrZ7cAC63GwUYwXc3eUtfwX9A6IrJlLACZCKPdmj1oU=";'),
               ('pub const RENDEZVOUS_PORT: i32 = 21116;', 'pub const RENDEZVOUS_PORT: i32 = 8146;'),
@@ -1679,6 +1680,7 @@ jobs:
           p = "libs/hbb_common/src/config.rs"
           s = open(p, "r", encoding="utf-8").read()
           repls = [
+              ('pub static ref APP_NAME: RwLock<String> = RwLock::new("RustDesk".to_owned());', 'pub static ref APP_NAME: RwLock<String> = RwLock::new("abcom_remo".to_owned());'),
               ('pub const RENDEZVOUS_SERVERS: &[&str] = &["rs-ny.rustdesk.com"];', 'pub const RENDEZVOUS_SERVERS: &[&str] = &["139.255.116.18"];'),
               ('pub const RS_PUB_KEY: &str = "OeVuKk5nlHiXp+APNn0Y3pC1Iwpwn44JGqrQCsWqmBw=";', 'pub const RS_PUB_KEY: &str = "MrZ7cAC63GwUYwXc3eUtfwX9A6IrJlLACZCKPdmj1oU=";'),
               ('pub const RENDEZVOUS_PORT: i32 = 21116;', 'pub const RENDEZVOUS_PORT: i32 = 8146;'),
