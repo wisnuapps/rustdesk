@@ -2269,7 +2269,7 @@ class CanvasModel with ChangeNotifier {
   double _scrollX = 0.0;
   // scroll offset y percent
   double _scrollY = 0.0;
-  ScrollStyle _scrollStyle = ScrollStyle.scrollauto;
+  ScrollStyle _scrollStyle = ScrollStyle.scrollbar;
   // edge scroll mode: trigger scrolling when the cursor is close to the edge of the view
   int _edgeScrollEdgeThickness = 100;
   // tracks whether edge scroll should be active, prevents spurious
@@ -2488,7 +2488,7 @@ class CanvasModel with ChangeNotifier {
     final style = await bind.sessionGetScrollStyle(sessionId: sessionId);
 
     _scrollStyle =
-        style != null ? ScrollStyle.fromString(style) : ScrollStyle.scrollauto;
+        style != null ? ScrollStyle.fromString(style) : ScrollStyle.scrollbar;
 
     if (_scrollStyle != ScrollStyle.scrollauto) {
       // Scrollbar and Scroll Edge share controllers and retain their positions.

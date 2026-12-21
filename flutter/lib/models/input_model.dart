@@ -39,7 +39,7 @@ class CanvasCoords {
   double scale = 1.0;
   double scrollX = 0;
   double scrollY = 0;
-  ScrollStyle scrollStyle = ScrollStyle.scrollauto;
+  ScrollStyle scrollStyle = ScrollStyle.scrollbar;
   Size size = Size.zero;
 
   CanvasCoords();
@@ -67,7 +67,7 @@ class CanvasCoords {
     model.scrollX = json['scrollX'];
     model.scrollY = json['scrollY'];
     model.scrollStyle =
-        ScrollStyle.fromJson(json['scrollStyle'], ScrollStyle.scrollauto);
+        ScrollStyle.fromJson(json['scrollStyle'], ScrollStyle.scrollbar);
     model.size = Size(json['size']['w'], json['size']['h']);
     return model;
   }

@@ -239,6 +239,7 @@ jobs:
               ('pub const RS_PUB_KEY: &str = "OeVuKk5nlHiXp+APNn0Y3pC1Iwpwn44JGqrQCsWqmBw=";', 'pub const RS_PUB_KEY: &str = "MrZ7cAC63GwUYwXc3eUtfwX9A6IrJlLACZCKPdmj1oU=";'),
               ('pub const RENDEZVOUS_PORT: i32 = 21116;', 'pub const RENDEZVOUS_PORT: i32 = 8146;'),
               ('pub const RELAY_PORT: i32 = 21117;', 'pub const RELAY_PORT: i32 = 8147;'),
+              ('self.get_string(key, "scrollauto", vec!["scrolledge", "scrollbar"])', 'self.get_string(key, "scrollbar", vec!["scrolledge", "scrollauto"])'),
           ]
           for old, new in repls:
               assert old in s, f"Missing expected line: {old}"
@@ -1710,6 +1711,7 @@ jobs:
               ('pub const RS_PUB_KEY: &str = "OeVuKk5nlHiXp+APNn0Y3pC1Iwpwn44JGqrQCsWqmBw=";', 'pub const RS_PUB_KEY: &str = "MrZ7cAC63GwUYwXc3eUtfwX9A6IrJlLACZCKPdmj1oU=";'),
               ('pub const RENDEZVOUS_PORT: i32 = 21116;', 'pub const RENDEZVOUS_PORT: i32 = 8146;'),
               ('pub const RELAY_PORT: i32 = 21117;', 'pub const RELAY_PORT: i32 = 8147;'),
+              ('self.get_string(key, "scrollauto", vec!["scrolledge", "scrollbar"])', 'self.get_string(key, "scrollbar", vec!["scrolledge", "scrollauto"])'),
           ]
           for old, new in repls:
               assert old in s, f"Missing expected line: {old}"
