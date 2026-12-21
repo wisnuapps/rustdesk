@@ -90,12 +90,12 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "ABCOM" "\0"
-            VALUE "FileDescription", "ABCOM Remo Remote Desktop" "\0"
+            VALUE "FileDescription", "ABCOM REMO Remote Desktop" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
-            VALUE "InternalName", "abcom-remo" "\0"
+            VALUE "InternalName", "abcom_remo" "\0"
             VALUE "LegalCopyright", "Copyright © 2026 ABCOM. All rights reserved." "\0"
-            VALUE "OriginalFilename", "ABCOM-Remo.exe" "\0"
-            VALUE "ProductName", "ABCOM Remo" "\0"
+            VALUE "OriginalFilename", "abcom_remo.exe" "\0"
+            VALUE "ProductName", "ABCOM REMO" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END
